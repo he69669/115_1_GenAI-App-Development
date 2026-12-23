@@ -29,9 +29,12 @@ def stop_reason(search_count, max_searches, tool_name, is_repeat):
     if tool_name not in {"search_official", "read_official_page"} or type(is_repeat) is not bool:
         raise ValueError("tool_name須為兩個工具之一，is_repeat須為bool")
 
-    # TODO A：依上面的規格，回傳擋下原因代號，或回傳None。
-    # 提示：先判斷「這次是搜尋，而且搜尋次數已滿」，再判斷是否重複；上面的型別檢查保留。
-    raise NotImplementedError("請完成TODO A：擋下規則，修改後重跑本格")
+    # TODO A（已完成）：先看搜尋次數是否已滿，再看是否重複；兩條都成立時回傳search_limit。
+    if tool_name == "search_official" and search_count >= max_searches:
+        return "search_limit"
+    if is_repeat:
+        return "repeated_action"
+    return None
 
 
 def check_a():
