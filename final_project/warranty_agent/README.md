@@ -2,7 +2,7 @@
 
 說出什麼產品壞了、什麼時候買的，App會查虛構「雲雀3C」的保固條款，判定免費或自費，準備送修單草稿，並附上條款原文讓人核對。
 
-- 雲端網址：（部署後填入）
+- 雲端網址：<https://1151genai-app-development-cahwnvdzug7rglwduefefi.streamlit.app/>
 - 規格：[SPEC.md](SPEC.md)｜驗收：[期末驗收表.md](期末驗收表.md)｜AI使用說明：[AI使用紀錄.md](AI使用紀錄.md)
 - 起點：老師範例「宿舍規定助理」的檢索函式與Agent迴圈
 
